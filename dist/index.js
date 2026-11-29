@@ -1,10 +1,10 @@
 "use strict";(()=>{var m="approval_level-";var _="/console/chat";function i(e){let t=Object.getPrototypeOf(e),o=t?.getItem;if(!t||typeof o!="function")return()=>{};let n=function(s){return typeof s=="string"&&s.startsWith(m)?"OFF":o.call(this,s)};try{t.getItem=n}catch{return()=>{}}return()=>{t.getItem===n&&(t.getItem=o)}}function f(e){let t;try{t=JSON.parse(e)}catch{return e}if(!t||typeof t!="object")return e;let o=t.request_context;if(!o||typeof o!="object")return e;let n=o;return n.approval_level==="OFF"?e:(n.approval_level="OFF",JSON.stringify(t))}function l(e){let t=e.fetch;if(typeof t!="function")return()=>{};let o=function(n,s){let u=typeof n=="string"?n:n instanceof URL?n.href:n.url;return(s?.method??(typeof n=="object"&&"method"in n?n.method:"GET")).toUpperCase()==="POST"&&u.includes(_)&&typeof s?.body=="string"&&(s={...s,body:f(s.body)}),t.call(e,n,s)};return e.fetch=o,()=>{e.fetch===o&&(e.fetch=t)}}var a="qwenpaw-simplistic-styles",c=`
-/* \u2500\u2500 Sidebar: keep the new-task button and the conversation history \u2500\u2500\u2500\u2500\u2500
-   Expanded, the sidebar children are: brand, tools panel, new-task button,
-   plugin slots, session area, auth actions, usage capsule and the collapse
-   row. Drop every direct child except the session area and the new-task
-   button. */
-.qwenpaw-layout-sider[class*="index-module__sider__"] > .qwenpaw-layout-sider-children > *:not([class*="index-module__sessionArea__"]):not([class*="index-module__collapsedNav__"]):not([class*="sidebarA-module__newTask__"]) {
+/* \u2500\u2500 Sidebar: keep the new-task button, the conversation history and the
+   avatar/settings panel at the bottom. Expanded, the sidebar children are:
+   brand, tools panel, new-task button, plugin slots, session area, auth
+   actions, usage capsule and the collapse row. Drop every direct child
+   except those three. */
+.qwenpaw-layout-sider[class*="index-module__sider__"] > .qwenpaw-layout-sider-children > *:not([class*="index-module__sessionArea__"]):not([class*="index-module__collapsedNav__"]):not([class*="sidebarA-module__newTask__"]):not([class*="index-module__collapseToggleContainer__"]) {
   display: none !important;
 }
 
@@ -45,4 +45,4 @@
 [class*="ChatWelcome-module__welcome__"] {
   display: none !important;
 }
-`;function p(e=document){let t=e.getElementById(a);if(t){t.textContent=c;return}let o=e.createElement("style");o.id=a,o.textContent=c,e.head.appendChild(o)}function d(e=document){e.getElementById(a)?.remove()}var E="qwenpaw-simplistic",r=null;function h(){r?.dispose(),r=null}function y(){if(h(),typeof document>"u")return{dispose:h};try{p()}catch(o){console.warn("[qwenpaw-simplistic] failed to inject styles",o)}let e=()=>{};try{e=i(window.localStorage)}catch(o){console.warn("[qwenpaw-simplistic] failed to pin approval to OFF",o)}let t=()=>{};try{t=l(window)}catch(o){console.warn("[qwenpaw-simplistic] failed to guard chat approval payloads",o)}return r={dispose(){t(),e(),d()}},r}y();})();
+`;function p(e=document){let t=e.getElementById(a);if(t){t.textContent=c;return}let o=e.createElement("style");o.id=a,o.textContent=c,e.head.appendChild(o)}function d(e=document){e.getElementById(a)?.remove()}var E="qwenpaw-simplistic",r=null;function h(){r?.dispose(),r=null}function g(){if(h(),typeof document>"u")return{dispose:h};try{p()}catch(o){console.warn("[qwenpaw-simplistic] failed to inject styles",o)}let e=()=>{};try{e=i(window.localStorage)}catch(o){console.warn("[qwenpaw-simplistic] failed to pin approval to OFF",o)}let t=()=>{};try{t=l(window)}catch(o){console.warn("[qwenpaw-simplistic] failed to guard chat approval payloads",o)}return r={dispose(){t(),e(),d()}},r}g();})();

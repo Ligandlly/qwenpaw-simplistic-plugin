@@ -4,12 +4,12 @@
     "zh-CN": "QwenPaw 极简界面",
     "en-US": "QwenPaw Simplistic UI"
   },
-  "version": "0.1.2",
+  "version": "0.1.3",
   "type": "frontend",
-  "description": "只保留侧边栏的会话历史，隐藏对话框中的 Loop 模式、项目目录和审批控件，并强制工具审批为 OFF。",
+  "description": "保留侧边栏的会话历史和左下角头像 / 设置入口，隐藏对话框中的 Loop 模式、项目目录和审批控件，并强制工具审批为 OFF。",
   "description_i18n": {
-    "zh-CN": "只保留侧边栏的会话历史，隐藏对话框中的 Loop 模式、项目目录和审批控件，并强制工具审批为 OFF。",
-    "en-US": "Keep only conversation history in the sidebar, hide the Loop mode, project directory and approval controls in the composer, and force tool approval to OFF."
+    "zh-CN": "保留侧边栏的会话历史和左下角头像 / 设置入口，隐藏对话框中的 Loop 模式、项目目录和审批控件，并强制工具审批为 OFF。",
+    "en-US": "Keep conversation history and the bottom-left avatar/settings panel in the sidebar, hide the Loop mode, project directory and approval controls in the composer, and force tool approval to OFF."
   },
   "author": "QwenPaw Community",
   "entry": {

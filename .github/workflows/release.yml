@@ -87,7 +87,7 @@ jobs:
           cat > notes.md <<EOF
           QwenPaw 极简界面 **$TAG**（\`plugin.json\` version \`$VERSION\`）。
 
-          只保留侧边栏的会话历史，隐藏对话框中的 Loop 模式、项目目录和审批控件，并强制工具审批为 \`OFF\`。
+          保留侧边栏的会话历史和左下角头像 / 设置入口，隐藏对话框中的 Loop 模式、项目目录和审批控件，并强制工具审批为 \`OFF\`。
 
           ## 安装
 

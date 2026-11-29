@@ -1,13 +1,12 @@
 # QwenPaw 极简界面
 
-一个纯前端 QwenPaw 插件：把界面收拢到「会话历史 + 输入框」，并去掉工具审批。
+一个纯前端 QwenPaw 插件：把界面收拢到「会话历史 + 输入框」并保留设置入口，去掉工具审批。
 
 ## 它做了什么
 
 **侧边栏**
 
-- 只保留会话历史列表。
-- 保留「新建任务」按钮与会话历史列表。
+- 保留「新建任务」按钮、会话历史列表，以及左下角的用户头像 / 设置面板（可打开头像管理、外观、设置等）。
 - 隐藏品牌区、工具/导航面板、插件插槽、账号操作、用量卡片、折叠按钮，以及侧栏左下角用于拖动/浮动侧栏的握把。
 - 折叠状态下只保留「新建任务」与「历史」两个入口（点击历史后仍在浮层里显示完整会话历史）。
 
@@ -46,7 +45,7 @@ qwenpaw plugin install /home/lly/projects/qwenpaw-simplistic-plugin
 ```bash
 npm install
 npm run package
-qwenpaw plugin install ./release/qwenpaw-simplistic-0.1.2.zip
+qwenpaw plugin install ./release/qwenpaw-simplistic-0.1.3.zip
 ```
 
 安装后重新加载控制台页面（必要时重启 QwenPaw）。插件列表里应出现 **QwenPaw 极简界面**。
@@ -81,7 +80,7 @@ npm run build   # 仅构建 dist/index.js
 2. 打 tag 并推送，tag 必须与 `plugin.json` 的版本一致（`v` + 版本号）：
 
 ```bash
-V=0.1.2
+V=0.1.3
 git tag "v$V" && git push origin "v$V"
 ```
 

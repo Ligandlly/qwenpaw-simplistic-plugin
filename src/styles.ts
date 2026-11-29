@@ -9,12 +9,12 @@
 export const STYLE_ID = "qwenpaw-simplistic-styles";
 
 const CSS = `
-/* ── Sidebar: keep the new-task button and the conversation history ─────
-   Expanded, the sidebar children are: brand, tools panel, new-task button,
-   plugin slots, session area, auth actions, usage capsule and the collapse
-   row. Drop every direct child except the session area and the new-task
-   button. */
-.qwenpaw-layout-sider[class*="index-module__sider__"] > .qwenpaw-layout-sider-children > *:not([class*="index-module__sessionArea__"]):not([class*="index-module__collapsedNav__"]):not([class*="sidebarA-module__newTask__"]) {
+/* ── Sidebar: keep the new-task button, the conversation history and the
+   avatar/settings panel at the bottom. Expanded, the sidebar children are:
+   brand, tools panel, new-task button, plugin slots, session area, auth
+   actions, usage capsule and the collapse row. Drop every direct child
+   except those three. */
+.qwenpaw-layout-sider[class*="index-module__sider__"] > .qwenpaw-layout-sider-children > *:not([class*="index-module__sessionArea__"]):not([class*="index-module__collapsedNav__"]):not([class*="sidebarA-module__newTask__"]):not([class*="index-module__collapseToggleContainer__"]) {
   display: none !important;
 }
 

@@ -39,11 +39,12 @@ describe("simplified layout", () => {
     injectStyles();
   });
 
-  it("keeps the new-task button and the session area, hides every other sidebar child", () => {
+  it("keeps the new-task button, session area and settings panel, hides every other sidebar child", () => {
     expect(display("new-task")).not.toBe("none");
     expect(display("sessions")).not.toBe("none");
     expect(display("history")).not.toBe("none");
-    for (const id of ["brand", "tools", "usage", "collapse"]) {
+    expect(display("collapse")).not.toBe("none");
+    for (const id of ["brand", "tools", "usage"]) {
       expect(display(id), id).toBe("none");
     }
   });
